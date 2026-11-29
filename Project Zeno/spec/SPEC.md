@@ -1,6 +1,8 @@
 # Phase 1 — Off-Chain WASM Execution with Bonded Attestation and On-Chain Conservation
 
-**Document status:** Specification — normative.
+> This specification is archived. The current implementation requirements are in the [canonical Zeno Phase 1 specification](https://github.com/Zeno-L2/zeno-docs/blob/main/phase-1/SPEC.md). The [Project Zeno archive index](../README.md) links to the Phase 2 planning documents and the original research PDF.
+
+**Document status:** Archived Phase 1 specification.
 **Version:** 1.6.0
 **Phase scope:** Phase 1 (single bonded executor per domain; bonded attestation, not trustless execution) is the single **active** point of a general model. The domain schema is generalised for multi-domain, multi-executor, external-input, and **bridge/messaging** operation across two per-domain security ladders (execution + foreign-fact) and two custody modes (§6, §17, §18), with Phase 1 as the degenerate case and every other configuration reserved/gated. The generalized bridge framework's reference material (worked examples, comparative mappings, testing/deployment) is the companion `research/bridges/BRIDGE-FRAMEWORK-SPEC.md`.
 **Classification:** Normative requirements with *Informative* commentary and explicitly marked *Deferred* items.

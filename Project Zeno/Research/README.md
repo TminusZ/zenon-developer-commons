@@ -4,7 +4,9 @@ This folder contains explanatory research notes on Project Zeno.
 
 The purpose of these notes is to explore the broader architecture implied by the Project Zeno specification while keeping a strict boundary between what is active in Phase 1, what is reserved, and what remains speculative.
 
-`SPEC.md` governs on any conflict.
+> These notes are historical. For current requirements and design status, see the [canonical Zeno Phase 1 specification](https://github.com/Zeno-L2/zeno-docs/blob/main/phase-1/SPEC.md) and [Phase 2 planning](https://github.com/Zeno-L2/zeno-docs/blob/main/phase-2/README.md).
+
+The [November 28, 2026 Phase 2 research PDF (v1.1)](Project_Zeno_Phase_2_Research_tminusz_v1.1.pdf) is available alongside the notes. See the [Project Zeno archive index](../README.md).
 
 ---
 
