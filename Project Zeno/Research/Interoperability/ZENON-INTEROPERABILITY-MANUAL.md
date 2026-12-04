@@ -10062,9 +10062,9 @@ The following classes of files are intentionally not embedded:
 
 The following controlling or informative upstream documents are named by Part II but are not embedded. The first three resolve to the pinned public Project Zeno snapshot identified in [Upstream provenance](#upstream-provenance):
 
-- [`SPEC.md` v1.3.0](https://github.com/TminusZ/zenon-developer-commons/blob/3d5612dbdc41e56d46fb89e54405427dea3d8198/Project%20Zeno/spec/SPEC.md) or the exact active successor;
+- [`SPEC.md` v1.3.0](https://github.com/TminusZ/zenon-developer-commons/blob/3d5612dbdc41e56d46fb89e54405427dea3d8198/Project%20Zeno/spec/SPEC.md) or its [active Phase 1 successor](https://github.com/Zeno-L2/zeno-docs/blob/main/phase-1/SPEC.md).
 - [`ARCHITECTURE.md`](https://github.com/TminusZ/zenon-developer-commons/blob/3d5612dbdc41e56d46fb89e54405427dea3d8198/Project%20Zeno/spec/ARCHITECTURE.md) at the repository commit under review;
-- [`EXECUTOR.md` v0.2.0](https://github.com/TminusZ/zenon-developer-commons/blob/3d5612dbdc41e56d46fb89e54405427dea3d8198/Project%20Zeno/spec/EXECUTOR.md) or the exact active successor;
+- [`EXECUTOR.md` v0.2.0](https://github.com/TminusZ/zenon-developer-commons/blob/3d5612dbdc41e56d46fb89e54405427dea3d8198/Project%20Zeno/spec/EXECUTOR.md) or its [active Phase 1 successor](https://github.com/Zeno-L2/zeno-docs/blob/main/phase-1/EXECUTOR.md).
 - `BRIDGE-FRAMEWORK-RESEARCH.md`; and
 - `GENERALIZING-TO-OTHER-CHAINS.md`.
 
